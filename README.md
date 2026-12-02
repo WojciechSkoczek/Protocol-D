@@ -1,5 +1,10 @@
 # Protocol D - BAO-anchored dipole harness (v0.6.5)
 
+## Methodological scope clarification (2026-12-02)
+
+[Gravitational modelling scope](docs/gravitational_model_scope.md): distinguish effective statistical proxies from self-consistent gravitational evolution. No change to the released protocol or results.
+
+
 Lightweight reproduction repository for the analysis harness used in Protocol D.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18726149.svg)](https://doi.org/10.5281/zenodo.18726149)
